@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EFood - Super Fast Food Delivery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <div class="logo">E<span>Food</span></div>
+      <nav>
+        <ul>
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#">Service</a></li>
+          <li><a href="#">Top cities</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+         <div class="cart-icon" onclick="goToCart()">
+            <img src="./asset/Buy.png" alt="">
+            <span id="cart-count">0</span>
+         </div>
+
+
+
+      <div class="header-right">
+        <i class="fas fa-search"></i>
+        <i class="fas fa-shopping-cart"></i>
+        <button class="btn-signup">Sign Up</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container grid-hero">
+      <div class="hero-content">
+        <h1>Super Fast <span>Food Delivery</span> Service</h1>
+        <p>Experience lightning-fast delivery straight to your doorstep. Fresh, hot, and delicious meals delivered in record time.</p>
+        <div class="hero-buttons">
+          <button class="btn-primary">Explore Food</button>
+          <button class="btn-outline">Download App</button>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="asset/curyer.img.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section class="section popular-category">
+    <div class="container">
+      <h2>Our Popular Category</h2>
+      <div class="category-tabs">
+        <button class="tab active"><img src="./asset/burger 1.png" alt="">Burger</button>
+        <button class="tab"><img src="asset/pizza 1.png" alt="">Pizza</button>
+        <button class="tab"><img src="asset/sandwich 1.png" alt="">Sushi</button>
+        <button class="tab"><img src="asset/sandwich 2 (1).png" alt="">Dessert</button>
+        <button class="tab"><img src="asset/dish 1.png" alt="">Drinks</button>
+      </div>
+      <div class="grid-food">
+        <div class="food-card">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Burger">
+          <div class="food-info">
+            <h4>Classic Burger</h4>
+            <div class="price-rating">
+              <span class="price">$8.99</span>
+              <span class="stars">★★★★☆</span>
+              <button class="card1" onclick="addToCart('Classic Burger', 8.99)">Add to cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="food-card">
+          <img src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Pizza">
+          <div class="food-info">
+            <h4>Beef Burger</h4>
+            <div class="price-rating">
+              <span class="price">$12.50</span>
+              <span class="stars">★★★★★</span>
+              <button class="card1" onclick="addToCart('Beef Burger', 12.50)">Add to cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="food-card">
+          <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Sushi">
+          <div class="food-info">
+            <h4>Salmon Sushi</h4>
+            <div class="price-rating">
+              <span class="price">$14.99</span>
+              <span class="stars">★★★★☆</span>
+              <button class="card1" onclick="addToCart('Salmon Sushi', 14.99)">Add to cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="food-card">
+          <img src="asset/blackBurger.png" alt="Dessert" style="background-color: transparent;">
+          <div class="food-info">
+
+          <h4>Chocolate Cake</h4>
+            <div class="price-rating">
+              <span class="price">$6.49</span>
+              <span class="stars">★★★★★</span>
+              <button class="card1" onclick="addToCart('Chocolate Cake', 6.49)">Add to cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section stay-home">
+    <div class="container grid-2">
+      <div class="stay-image">
+        <img src="./asset/food delivery 4.png" alt="Delivery illustration">
+      </div>
+      <div class="stay-content">
+        <h2>Stay At Home & Order Online</h2>
+        <p>Enjoy your favorite meals without leaving your couch. We bring restaurant-quality food right to your door.</p>
+        <ul>
+          <li>Fast delivery in under 30 minutes</li>
+          <li>Wide range of restaurants and cuisines</li>
+          <li>Secure online payment options</li>
+          <li>Real-time order tracking</li>
+          <li>Exclusive deals and discounts</li>
+        </ul>
+        <button class="btn-primary">See More</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section top-restaurants">
+    <div class="container">
+      <h2>Top Food Restaurants</h2>
+      <div class="grid-restaurants">
+        <div class="restaurant-card">
+          <img src="./asset/Rectangle 53.png" alt="Restaurant 1" class="card12">
+          <div class="restaurant-info">
+            <h4>Burger King</h4>
+            <p class="location">Downtown, 1.2 km</p>
+            <div class="rating-arrow">
+              <span>11:00 AM - 10:00 PM</span>
+              <button class="arrow-btn"><img src="./asset/fi-rr-arrow-small-right 1.png" alt=""></button>
+            </div>
+          </div>
+        </div>
+        <div class="restaurant-card">
+          <img src="./asset/Rectangle 53 (1).png" alt="Restaurant 2">
+          <div class="restaurant-info">
+            <h4>Pizza Hut</h4>
+            <p class="location">Central Park, 0.8 km</p>
+            <div class="rating-arrow">
+              <span>11:00 AM - 10:00 PM</span>
+              <button class="arrow-btn"><img src="./asset/fi-rr-arrow-small-right 1.png" alt=""></button>
+            </div>
+          </div>
+        </div>
+        <div class="restaurant-card">
+          <img src="./asset/Rectangle 53 (2).png" alt="Restaurant 3" class="card12">
+          <div class="restaurant-info">
+            <h4>Sushi Zone</h4>
+            <p class="location">River Side, 2.1 km</p>
+            <div class="rating-arrow">
+              <span>11:00 AM - 10:00 PM</span>
+              <button class="arrow-btn"><img src="./asset/fi-rr-arrow-small-right 1.png" alt=""></button>
+            </div>
+          </div>
+        </div>
+        <div class="restaurant-card">
+          <img src="./asset/Rectangle 53 (3).png" alt="Restaurant 4" class="card12" style="height: 263px;">
+          <div class="restaurant-info">
+            <h4>Taco Fiesta</h4>
+            <p class="location">Uptown, 1.5 km</p>
+            <div class="rating-arrow">
+              <span>11:00 AM - 10:00 PM</span>
+              <button class="arrow-btn"><img src="./asset/fi-rr-arrow-small-right 1.png" alt=""></button>
+            </div>
+          </div>
+        </div>
+        <div class="restaurant-card">
+          <img src="./asset/Rectangle 53 (4).png" alt="Restaurant 5" class="card12">
+          <div class="restaurant-info">
+            <h4>Golden Dragon</h4>
+            <p class="location">East Side, 3.0 km</p>
+            <div class="rating-arrow">
+              <span>11:00 AM - 10:00 PM</span>
+              <button class="arrow-btn"><img src="./asset/fi-rr-arrow-small-right 1.png" alt=""></button>
+            </div>
+          </div>
+        </div>
+        <div class="restaurant-card">
+          <img src="./asset/Rectangle 53 (5).png" alt="Restaurant 6" class="card12">
+          <div class="restaurant-info">
+            <h4>Green Bowl</h4>
+            <p class="location">West End, 1.9 km</p>
+            <div class="rating-arrow">
+              <span>11:00 AM - 10:00 PM</span>
+              <button class="arrow-btn"><img src="./asset/fi-rr-arrow-small-right 1.png" alt=""></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section mobile-app">
+    <div class="container grid-2">
+      <div class="app-content">
+        <h2>Download Our Mobile App</h2>
+        <p>Get exclusive deals, faster ordering, and real-time tracking on the go. Available on both iOS and Android.</p>
+          <img src="./asset/Download app.png" alt="">
+
+      </div>
+      <div class="app-mockups">
+        <img src="./asset/phone removed.png" alt="Mobile 1" class="mockup one">
+       </div>
+    </div>
+  </section>
+
+  <section class="testimonial">
+    <div class="container">
+        
+        <h2 class="section-title">
+            What Our Client Are <span>Saying</span>
+        </h2>
+
+        <div class="testimonial-wrapper">
+            
+            <div class="testimonial-image">
+                <img src="./asset/Rectangle 8.png" alt="Client">
+            </div>
+
+            <div class="testimonial-content">
+
+                <p>
+                    EFood has the most intriguing food order system in the country. 
+                    UI in both their app and web is very simple and easy to use, 
+                    enhancing the UX. Their delivery men are also quite professional 
+                    and knows the neighborhood well. Till now I never had to guide 
+                    them to my address for delivery.
+                </p>
+
+                <div class="client-info">
+                    <h3>Anglina Jole</h3>
+                    <span>Food lover</span>
+                </div>
+
+                <div class="arrows">
+                    <button class="arrow left"><img src="./asset/ArrowLeft.png" alt=""></button>
+                    <button class="arrow right"><img src="./asset/ArrowRight.png" alt=""></button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+  <section class="subscribe">
+    <div class="container">
+      <h2>Subscribe To Our Newsletter</h2>
+      <p>Get the latest updates, exclusive offers and delicious deals directly in your inbox.</p>
+      <form class="subscribe-form">
+        <input type="email" placeholder="Enter your email address" required>
+        <button type="submit" class="btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container grid-footer">
+      <div class="footer-col">
+        <div class="logo">E<span>Food</span></div>
+        <p>Delivering happiness to your doorstep since 2023. Fast, fresh, and reliable food delivery service.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>For Foodies</h4>
+        <ul>
+          <li><a href="#">Code of conduct</a></li>
+          <li><a href="#">Community</a></li>
+          <li><a href="#">Restaurants</a></li>
+          <li><a href="#">Deliver with us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Learn More</h4>
+        <ul>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Security</a></li>
+          <li><a href="#">Terms</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+      <script src="main.js"></script>
+</body>
+</html>

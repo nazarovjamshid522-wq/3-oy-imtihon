@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shopping Cart - Delicious</title>
+<link rel="stylesheet" href="./card.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <div class="header">
+    <div class="logo">🍽 Delicious</div>
+    <nav>
+      <a href="#">Menu</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+      <a href="#" class="back">← Back to Menu</a>
+    </nav>
+  </div>
+</header>
+
+<section class="cart-section">
+  <h1>🛒 Your Shopping Cart</h1>
+
+  <div class="cart-wrapper">
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="summary">
+      <h2>Order Summary</h2>
+
+      <div class="row">
+        <span>Subtotal</span>
+        <span id="subtotal">$0</span>
+      </div>
+
+      <div class="row">
+        <span>Tax (10%)</span>
+        <span id="tax">$0</span>
+      </div>
+
+      <div class="row">
+        <span>Delivery Fee</span>
+        <span>$3.99</span>
+      </div>
+
+      <div class="row total">
+        <span>Total</span>
+        <span id="total">$0</span>
+      </div>
+
+      <button class="checkout">Proceed to Checkout →</button>
+
+      <input type="text" placeholder="Enter promo code" class="promo">
+      <button class="apply">Apply Code</button>
+    </div>
+  </div>
+</section>
+
+<script src="basket.js"></script>
+</body>
+</html>

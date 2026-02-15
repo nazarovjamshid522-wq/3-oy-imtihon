@@ -1,0 +1,175 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#667eea,#764ba2);
+  min-height:100vh;
+  color:#fff;
+}
+
+header{
+  background:#f3f3f3;
+  padding:20px 0;
+}
+
+.header{
+  width:90%;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color:#333;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:700;
+}
+
+nav{
+  display:flex;
+  gap:25px;
+  align-items:center;
+}
+
+nav a{
+  text-decoration:none;
+  color:#333;
+}
+
+.back{
+  background:linear-gradient(135deg,#667eea,#764ba2);
+  color:#fff;
+  padding:10px 20px;
+  border-radius:30px;
+}
+
+.cart-section{
+  width:90%;
+  margin:60px auto;
+}
+
+.cart-wrapper{
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:40px;
+}
+
+.cart-items{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.cart-item{
+  background:#fff;
+  color:#333;
+  padding:20px;
+  border-radius:15px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.item-info{
+  display:flex;
+  gap:15px;
+  align-items:center;
+}
+
+.item-info img{
+  width:80px;
+  height:80px;
+  border-radius:10px;
+  object-fit:cover;
+}
+
+.quantity{
+  display:flex;
+  gap:10px;
+  align-items:center;
+}
+
+.quantity button{
+  width:30px;
+  height:30px;
+  border:none;
+  background:#667eea;
+  color:#fff;
+  border-radius:50%;
+  cursor:pointer;
+}
+
+.remove{
+  background:red;
+  color:#fff;
+  border:none;
+  padding:5px 12px;
+  border-radius:15px;
+  cursor:pointer;
+}
+
+.summary{
+  background:#fff;
+  color:#333;
+  padding:30px;
+  border-radius:20px;
+}
+
+.summary h2{
+  margin-bottom:20px;
+}
+
+.row{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:15px;
+}
+
+.total{
+  font-weight:700;
+  font-size:18px;
+  margin-top:15px;
+}
+
+.checkout{
+  width:100%;
+  margin-top:20px;
+  padding:15px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(135deg,#667eea,#764ba2);
+  color:#fff;
+  font-weight:600;
+  cursor:pointer;
+}
+
+.promo{
+  width:100%;
+  padding:12px;
+  margin-top:15px;
+  border-radius:25px;
+  border:1px solid #ccc;
+}
+
+.apply{
+  width:100%;
+  margin-top:10px;
+  padding:12px;
+  border-radius:25px;
+  border:2px solid #667eea;
+  background:none;
+  color:#667eea;
+  font-weight:600;
+  cursor:pointer;
+}
+
+@media(max-width:900px){
+  .cart-wrapper{
+    grid-template-columns:1fr;
+  }
+}
